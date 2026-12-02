@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="calendar" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="4.8" width="17" height="16" rx="1.9"/>
+      <path d="M7.7 3v4M16.3 3v4M3.5 9.5h17"/>
+    </g>
+  </symbol>
+  <symbol id="chevron" viewBox="0 0 24 24">
+    <path d="m5 9 7 7 7-7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="close" viewBox="0 0 24 24">
+    <path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="house" viewBox="0 0 24 24">
+    <path d="M3 11 12 3l9 8M5 10v11h5v-6h4v6h5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="mail" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+      <path d="m3.5 6 8.5 7 8.5-7"/>
+    </g>
+  </symbol>
+  <symbol id="instagram" viewBox="0 0 24 24">
+    <rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5.1" stroke="currentColor" stroke-width="2" fill="none"/>
+    <circle cx="12" cy="12" r="4.3" stroke="currentColor" stroke-width="2" fill="none"/>
+    <circle cx="17.8" cy="6.3" r="1.2" fill="currentColor"/>
+  </symbol>
+  <symbol id="facebook" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.03 4.39 11.03 10.13 11.93v-8.44H7.08v-3.49h3.05V9.4c0-3.03 1.8-4.7 4.54-4.7 1.31 0 2.69.23 2.69.23V7.9h-1.52c-1.49 0-1.96.94-1.96 1.89v2.28h3.34l-.53 3.49h-2.81V24C19.6 23.1 24 18.1 24 12.07Z"/>
+  </symbol>
+</svg>
