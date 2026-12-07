@@ -18,13 +18,6 @@ const translations = {
     hiking: "Hiking",
     cycling: "Cycling",
     about1: "**Birkenhaus** has **four bedrooms** and **three bathrooms**. One bedroom has an **infrared sauna**. The main living area has a **fireplace**, **darts** and a **foosball table**. Next door is a dining room with a fully equipped kitchen and a table big enough for a larger group.",
-    about2: "The spacious garden has a **terrace** with seating and a **barbecue**. A **hot tub** is just a few steps from the door, and younger guests have a **playground** with swings and a slide.",
-    about3: "Whether you visit in summer or winter, there are plenty of places near the chalet to spend time doing what you enjoy.",
-    about4: "The surrounding **hills and mountains** are worth exploring. Set off **cycling** or **skiing** nearby, or visit **Špindlerův Mlýn**. **Vrchlabí** itself has an **aquatic centre**, **football** and **ice hockey stadiums**, winter **cross-country ski trails** and **historic and cultural sites**.",
-    about5: "Whatever you choose, **Birkenhaus** welcomes you back with modern comforts and traditional character. Take time to recharge and plan tomorrow’s adventure.",
-    wifi: "Wi-Fi",
-    tv: "TV",
-    parking: "Parking",
     companyId: "Company ID",
     skip: "Skip to content",
     mainNav: "Main navigation",
@@ -34,25 +27,61 @@ const translations = {
     menuClose: "Close navigation",
     close: "Close",
     amenities: "Amenities",
-    calendarFallback: "Check Booking.com for the chalet’s current availability.",
     bookOn: "Book on Booking.com",
     photoPreview: "Photo preview",
     mapTitle: "Google Maps – Birkenhaus Wellness",
     directions: "Open the address in Google Maps",
     facebook: "Find Birkenhaus Wellness on Facebook",
     description: "Birkenhaus Wellness is a timber chalet in Vrchlabí in the Giant Mountains, with a private sauna, outdoor hot tub, garden and parking. Explore the chalet and check availability.",
-    "about-1": "Lounge with a fireplace and leather chairs",
-    "about-2": "Bright loft bedroom",
     "about-3": "Dining room with a long wooden table and kitchen",
-    "about-4": "Outdoor hot tub next to the chalet",
-    "about-5": "Aerial view of the Giant Mountains",
-    "about-6": "Vrchlabí Castle and its park",
     "gallery-1": "Loft bedroom with red curtains",
     "gallery-2": "Aerial view of traditional chalets in Harta",
     "gallery-3": "Living room with a fireplace and foosball table",
     "gallery-4": "Close-up of the outdoor hot tub in the garden",
     "gallery-5": "Bathroom with a walk-in shower",
-    "gallery-6": "Loft bedroom with twin beds"
+    "gallery-6": "Loft bedroom with twin beds",
+    tips: "Nearby attractions",
+    moreOpen: "More about the chalet",
+    moreClose: "Show less",
+    playground: "Playground",
+    darts: "Darts",
+    foosball: "Foosball",
+    wifiTv: "Wi-Fi and TV",
+    parking: "Parking spaces",
+    phone: "Call +420 608 569 991",
+    email: "Email info@birkenhaus.cz",
+    tipsIntro: "Birkenhaus is in a more secluded part of Vrchlabí. Head into town or visit nearby towns for historic sights, good food and sports. Here are some of our favourite places to visit.",
+    about2: "**Private parking spaces** are available. **Free Wi-Fi** covers the whole chalet, and there is a **TV** in the main living area.",
+    about2Extra: "Younger guests will find toys, board games and books to keep them entertained indoors.",
+    about3: "The spacious garden has a **terrace** with seating and a **barbecue**. A **hot tub** is just a few steps from the door, and younger guests have a **playground** with swings and a slide.",
+    about3Extra: "You can bring your pets along. There is plenty of space in the garden for them to run around, and the nearby woods are great for walks together.",
+    about4: "Whether you visit in summer or winter, there are plenty of places near the chalet to spend time doing what you enjoy.",
+    about4Extra: "We look forward to welcoming you.",
+    "about-1": "Birkenhaus timber chalet in a snowy garden",
+    "about-2": "Lounge with a fireplace and leather chairs",
+    "about-4": "Foosball table in the lounge",
+    "about-5": "Outdoor hot tub next to the chalet",
+    "about-6": "Dartboard in the lounge",
+    tip1Title: "Vrchlabí Castle and its park",
+    tip1Text: "The Renaissance castle, completed in 1546, stands on the site of a former moated fortress. Take a walk around the castle and through its park.",
+    tip2Title: "Botta Caffe",
+    tip2Text: "A restaurant in central Vrchlabí with seasonal cooking, local ingredients and international influences. Stop in for lunch while exploring the town or come for dinner.",
+    tip3Title: "Augustinian monastery and Giant Mountains Museum",
+    tip3Text: "Discover the region’s nature and history in a former Baroque monastery, then take a stroll through the monastery garden.",
+    tip4Title: "Herlíkovice–Bubákov ski resort",
+    tip4Text: "Two connected ski areas with one pass and around 12 kilometres of runs. Both families and leisure skiers will find slopes to suit them.",
+    tip5Title: "Vrchlabí Aquatic Centre",
+    tip5Text: "The Vejsplachy centre has a 25-metre swimming pool, a leisure pool, children’s slides and a 60-metre water slide. A good family outing on a rainy day.",
+    tip6Title: "Church of St Lawrence",
+    tip6Text: "The slender 60-metre tower marks this late 19th-century Gothic Revival church. A copper baptismal font from 1566 is among its oldest pieces.",
+    tip7Title: "Pivovarská bašta",
+    tip7Text: "Try beer from the Krkonošský medvěd microbrewery at this brewery restaurant in Hořejší Vrchlabí. A convenient stop on the way back from Špindlerův Mlýn.",
+    tip8Title: "Four historic houses",
+    tip8Text: "These timber gabled houses with arcades on Náměstí Míru give a glimpse of 17th-century Vrchlabí. During renovations to the museum exhibition, you can admire them from outside.",
+    tip9Title: "Špindlerův Mlýn",
+    tip9Text: "Ski at Svatý Petr or Medvědín in winter. In summer, take the lift up Medvědín and hike towards the source of the Elbe. For a shorter walk, head to the Labská reservoir.",
+    tip10Title: "Jilemnice",
+    tip10Text: "Walk from the old town square to the timber houses of Zvědavá ulička, then visit the Giant Mountains Museum in the former Harrach castle to learn about the early days of skiing in the region."
   },
   de: {
     home: "Startseite",
@@ -69,13 +98,6 @@ const translations = {
     hiking: "Wandern",
     cycling: "Radfahren",
     about1: "Das **Birkenhaus** hat **vier Schlafzimmer** und **drei Badezimmer**. In einem der Schlafzimmer befindet sich eine **Infrarotsauna**. Im Aufenthaltsraum gibt es einen **Kamin**, **Darts** und einen **Tischkicker**. Gleich nebenan liegt das Esszimmer mit voll ausgestatteter Küche und einem Tisch, an dem auch größere Gruppen Platz finden.",
-    about2: "Zum großen Garten gehört eine **geräumige Terrasse** mit Sitzgelegenheiten und **Grill**. Nur wenige Schritte von der Tür entfernt wartet der **Whirlpool**. Für die jüngsten Gäste gibt es einen **Spielplatz** mit Schaukeln und Rutsche.",
-    about3: "Ob im Sommer oder im Winter, rund um das Ferienhaus finden Sie viele Möglichkeiten für Ihre Lieblingsaktivitäten.",
-    about4: "Die umliegenden **Berge und Hügel** laden zum **Radfahren** und **Skifahren** ein. Auch **Špindlerův Mlýn** liegt ganz in der Nähe. In **Vrchlabí** selbst gibt es ein **Erlebnisbad**, ein **Fußball- und Eishockeystadion**, im Winter **Langlaufloipen** sowie **historische und kulturelle Sehenswürdigkeiten**.",
-    about5: "Wie auch immer Sie Ihren Tag verbringen, im **Birkenhaus** warten moderner Komfort und traditionelles Ambiente auf Sie. Hier können Sie Kraft tanken und Ihr nächstes Abenteuer planen.",
-    wifi: "WLAN",
-    tv: "TV",
-    parking: "Parkplatz",
     companyId: "Unternehmens-ID",
     skip: "Zum Inhalt springen",
     mainNav: "Hauptnavigation",
@@ -85,29 +107,65 @@ const translations = {
     menuClose: "Navigation schließen",
     close: "Schließen",
     amenities: "Ausstattung",
-    calendarFallback: "Die aktuelle Verfügbarkeit des Ferienhauses finden Sie auf Booking.com.",
     bookOn: "Auf Booking.com buchen",
     photoPreview: "Fotovorschau",
     mapTitle: "Google Maps – Birkenhaus Wellness",
     directions: "Adresse in Google Maps öffnen",
     facebook: "Birkenhaus Wellness auf Facebook suchen",
     description: "Birkenhaus Wellness ist ein Ferienhaus in Vrchlabí im Riesengebirge mit privater Sauna, Außenwhirlpool, Garten und Parkplatz. Entdecken Sie das Haus und prüfen Sie die Verfügbarkeit.",
-    "about-1": "Aufenthaltsraum mit Kamin und Ledersesseln",
-    "about-2": "Helles Dachschlafzimmer",
     "about-3": "Esszimmer mit langem Holztisch und Küche",
-    "about-4": "Außenwhirlpool neben dem Ferienhaus",
-    "about-5": "Luftaufnahme des Riesengebirges",
-    "about-6": "Schloss und Schlosspark in Vrchlabí",
     "gallery-1": "Dachschlafzimmer mit roten Vorhängen",
     "gallery-2": "Luftaufnahme der Holzhäuser in Harta",
     "gallery-3": "Wohnzimmer mit Kamin und Tischkicker",
     "gallery-4": "Detail des Außenwhirlpools im Garten",
     "gallery-5": "Badezimmer mit begehbarer Dusche",
-    "gallery-6": "Dachschlafzimmer mit zwei Einzelbetten"
+    "gallery-6": "Dachschlafzimmer mit zwei Einzelbetten",
+    tips: "Tipps für die Umgebung",
+    moreOpen: "Mehr zum Ferienhaus",
+    moreClose: "Weniger anzeigen",
+    playground: "Spielplatz",
+    darts: "Darts",
+    foosball: "Tischkicker",
+    wifiTv: "WLAN und TV",
+    parking: "Parkplätze",
+    phone: "+420 608 569 991 anrufen",
+    email: "E-Mail an info@birkenhaus.cz schreiben",
+    tipsIntro: "Birkenhaus liegt in einem etwas abgelegeneren Teil von Vrchlabí. Im Zentrum und in den Nachbarorten erwarten Sie Sehenswürdigkeiten, gutes Essen und Sportangebote. Hier sind unsere Tipps für Ihren Aufenthalt.",
+    about2: "Ihnen stehen **private Parkplätze** zur Verfügung. **Kostenloses WLAN** gibt es im ganzen Haus, und im großen Aufenthaltsraum steht ein **Fernseher**.",
+    about2Extra: "Für die jüngeren Gäste gibt es drinnen Spielzeug, Brettspiele und Bücher.",
+    about3: "Zum großen Garten gehört eine **geräumige Terrasse** mit Sitzgelegenheiten und **Grill**. Nur wenige Schritte von der Tür entfernt wartet der **Whirlpool**. Für die jüngsten Gäste gibt es einen **Spielplatz** mit Schaukeln und Rutsche.",
+    about3Extra: "Sie können Ihre Haustiere mitbringen. Der Garten bietet ihnen Platz zum Herumtollen, und die Wälder in der Nähe laden zu gemeinsamen Spaziergängen ein.",
+    about4: "Ob im Sommer oder im Winter, rund um das Ferienhaus finden Sie viele Möglichkeiten für Ihre Lieblingsaktivitäten.",
+    about4Extra: "Wir freuen uns auf Ihren Besuch.",
+    "about-1": "Das Birkenhaus im verschneiten Garten",
+    "about-2": "Aufenthaltsraum mit Kamin und Ledersesseln",
+    "about-4": "Tischkicker im Aufenthaltsraum",
+    "about-5": "Außenwhirlpool neben dem Ferienhaus",
+    "about-6": "Dartscheibe im Aufenthaltsraum",
+    tip1Title: "Schloss Vrchlabí und Schlosspark",
+    tip1Text: "Das Renaissanceschloss von 1546 steht an der Stelle einer ehemaligen Wasserburg. Ein Spaziergang um das Schloss lässt sich mit einem Besuch des Schlossparks verbinden.",
+    tip2Title: "Botta Caffe",
+    tip2Text: "Das Restaurant im Zentrum von Vrchlabí serviert saisonale Gerichte mit regionalen Zutaten und internationalen Einflüssen. Ideal für eine Mittagspause beim Stadtbummel oder zum Abendessen.",
+    tip3Title: "Augustinerkloster und Riesengebirgsmuseum",
+    tip3Text: "Im ehemaligen Barockkloster erfahren Sie mehr über die Natur und Geschichte des Riesengebirges. Danach lädt der Klostergarten zu einem Spaziergang ein.",
+    tip4Title: "Skigebiet Herlíkovice–Bubákov",
+    tip4Text: "Zwei verbundene Skigebiete mit einem Skipass und rund 12 Kilometern Pisten. Familien mit Kindern und Freizeitskifahrer finden hier passende Abfahrten.",
+    tip5Title: "Aquacentrum Vrchlabí",
+    tip5Text: "In Vejsplachy gibt es ein 25-Meter-Schwimmbecken, ein Erlebnisbecken, Kinderrutschen und eine 60 Meter lange Wasserrutsche. Ein Ausflugsziel für Familien auch bei Regen.",
+    tip6Title: "Kirche St. Laurentius",
+    tip6Text: "Die neugotische Kirche aus dem späten 19. Jahrhundert erkennen Sie am schlanken, 60 Meter hohen Turm. Ein kupfernes Taufbecken von 1566 zählt zu den ältesten Stücken im Innenraum.",
+    tip7Title: "Pivovarská bašta",
+    tip7Text: "In diesem Brauereigasthaus in Hořejší Vrchlabí können Sie das Bier der Hausbrauerei Krkonošský medvěd probieren. Es bietet sich als Zwischenstopp nach einem Ausflug nach Špindlerův Mlýn an.",
+    tip8Title: "Vier historische Häuser",
+    tip8Text: "Die hölzernen Giebelhäuser mit Laubengängen am Náměstí Míru erinnern an das Vrchlabí des 17. Jahrhunderts. Während der Erneuerung der Museumsausstellung können Sie die Häuser von außen ansehen.",
+    tip9Title: "Špindlerův Mlýn",
+    tip9Text: "Im Winter locken die Pisten in Svatý Petr und am Medvědín. Im Sommer fahren Sie mit der Seilbahn auf den Medvědín und wandern weiter Richtung Elbquelle. Für einen kürzeren Spaziergang eignet sich die Umgebung der Labská-Talsperre.",
+    tip10Title: "Jilemnice",
+    tip10Text: "Spazieren Sie vom historischen Marktplatz zu den Holzhäusern in der Zvědavá ulička. Im Riesengebirgsmuseum im ehemaligen Schloss der Grafen von Harrach erfahren Sie mehr über die Anfänge des Skisports in der Region."
   }
 };
 
-const czech = { menuOpen: "Otevřít navigaci", menuClose: "Zavřít navigaci" };
+const czech = { menuOpen: "Otevřít navigaci", menuClose: "Zavřít navigaci", moreOpen: "Více o chalupě", moreClose: "Zobrazit méně" };
 const languages = {
   cs: { bookingSuffix: "cs", locale: "cs_CZ" },
   en: { bookingSuffix: "en-gb", locale: "en_GB" },
@@ -133,6 +191,9 @@ const mobileReserveClose = document.querySelector(".mobile-reserve-close");
 const reserveLinks = [...document.querySelectorAll("[data-reserve]")];
 const lightboxImg = lightbox.querySelector("img");
 const map = document.querySelector(".map");
+const moreToggle = document.querySelector(".more-toggle");
+const moreLabel = moreToggle.querySelector("span");
+const morePanel = document.querySelector("#hero-more");
 
 let activeLanguage = "cs";
 let activeOverlay = null;
@@ -206,6 +267,7 @@ function applyLanguage(language) {
   }
 
   updateMenuLabel();
+  updateMoreLabel();
   if (activePhoto) lightboxImg.alt = activePhoto.alt;
   updateCurrentSection();
   try { localStorage.setItem("birkenhaus-language", language); } catch { /* Use the current language when storage is unavailable. */ }
@@ -214,6 +276,21 @@ function applyLanguage(language) {
 function updateMenuLabel() {
   navToggle.setAttribute("aria-label", message(navToggle.getAttribute("aria-expanded") === "true" ? "menuClose" : "menuOpen"));
 }
+
+function updateMoreLabel() {
+  moreLabel.textContent = message(moreToggle.getAttribute("aria-expanded") === "true" ? "moreClose" : "moreOpen");
+}
+
+function setMore(open) {
+  moreToggle.setAttribute("aria-expanded", String(open));
+  morePanel.classList.toggle("is-open", open);
+  morePanel.inert = desktop.matches && !open;
+  updateMoreLabel();
+}
+
+moreToggle.addEventListener("click", () => {
+  setMore(moreToggle.getAttribute("aria-expanded") !== "true");
+});
 
 function setNavigation(open) {
   mainNav.classList.toggle("is-open", open);
@@ -256,9 +333,11 @@ function setLanguageMenu(open, restoreFocus = false) {
   }
 }
 
-navToggle.addEventListener("click", () => {
+navToggle.addEventListener("click", event => {
   setLanguageMenu(false);
-  setNavigation(navToggle.getAttribute("aria-expanded") !== "true");
+  const open = navToggle.getAttribute("aria-expanded") !== "true";
+  setNavigation(open);
+  if (!open && event.detail > 0) navToggle.blur();
 });
 
 languageToggle.addEventListener("click", () => {
@@ -419,6 +498,9 @@ document.addEventListener("keydown", event => {
     else if (mainNav.classList.contains("is-open")) {
       setNavigation(false);
       navToggle.focus();
+    } else if (morePanel.classList.contains("is-open")) {
+      setMore(false);
+      moreToggle.focus({ preventScroll: true });
     } else return;
     event.preventDefault();
     return;
@@ -440,6 +522,10 @@ document.addEventListener("keydown", event => {
 
 desktop.addEventListener("change", () => {
   if (!desktop.matches && mainNav.contains(document.activeElement)) navToggle.focus();
+  if (!desktop.matches && document.activeElement === moreToggle) {
+    document.querySelector(".hero-actions [data-reserve]").focus({ preventScroll: true });
+  }
+  setMore(false);
   setNavigation(false);
   if (activeOverlay === reserve && !document.activeElement?.getClientRects().length) headerReserve.focus();
 });
@@ -452,7 +538,7 @@ if ("IntersectionObserver" in window && !reducedMotion.matches) {
       target.classList.add("revealed");
       observer.unobserve(target);
     }
-  }, { rootMargin: "0px 0px -180px 0px" });
+  }, { rootMargin: `0px 0px -${Math.min(200, Math.round(innerHeight * 0.3))}px 0px` });
 
   for (const node of document.querySelectorAll("[data-reveal]")) {
     if (node.getBoundingClientRect().top < innerHeight) continue;
@@ -464,4 +550,5 @@ if ("IntersectionObserver" in window && !reducedMotion.matches) {
 let preferredLanguage = "cs";
 try { preferredLanguage = localStorage.getItem("birkenhaus-language") || preferredLanguage; } catch { /* Czech is the default. */ }
 setNavigation(false);
+setMore(false);
 applyLanguage(Object.hasOwn(languages, preferredLanguage) ? preferredLanguage : "cs");

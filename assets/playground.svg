@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">Dětské hřiště</title>
+  <defs>
+    <g id="symbol" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M75 132l52-47 52 47H75zm13 0v111m78-111v37m-55-3h55m-55 0v77"/>
+      <path d="M88 188h23m-23 18h23m-23 18h23"/>
+      <path d="M166 168c25 0 34 14 46 36 10 18 21 24 42 24h7v15h-9c-29 0-44-11-57-33-10-17-16-26-29-26v59"/>
+      <path d="M74 243h107"/>
+        </g>
+    <filter id="wide" x="-45%" y="-45%" width="190%" height="190%">
+      <feMorphology operator="dilate" radius="6"/>
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="warm" x="-25%" y="-25%" width="150%" height="150%">
+      <feMorphology operator="dilate" radius="1.5"/>
+      <feGaussianBlur stdDeviation="4.2"/>
+    </filter>
+    <filter id="near" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+  </defs>
+  <use href="#symbol" stroke="#fa950d" filter="url(#wide)" opacity=".8"/>
+  <use href="#symbol" stroke="#ff9900" filter="url(#warm)"/>
+  <use href="#symbol" stroke="#ffc34b" filter="url(#near)"/>
+  <use href="#symbol" stroke="#ffe9a3"/>
+</svg>

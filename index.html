@@ -18,15 +18,15 @@
   <meta property="og:description"
     content="Birkenhaus Wellness je roubená chalupa ve Vrchlabí v Krkonoších se soukromou saunou, venkovní vířivkou, zahradou a parkováním. Prohlédněte si chalupu a zjistěte dostupnost pobytu.">
   <meta property="og:image" content="https://birkenhaus.cz/assets/hero.webp">
-  <meta property="og:image:width" content="2400">
-  <meta property="og:image:height" content="1600">
-  <meta property="og:image:alt" content="Chalupa Birkenhaus Wellness při západu slunce">
+  <meta property="og:image:width" content="5712">
+  <meta property="og:image:height" content="4284">
+  <meta property="og:image:alt" content="Chalupa Birkenhaus Wellness pod hvězdnou oblohou">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Birkenhaus Wellness">
   <meta name="twitter:description"
     content="Birkenhaus Wellness je roubená chalupa ve Vrchlabí v Krkonoších se soukromou saunou, venkovní vířivkou, zahradou a parkováním. Prohlédněte si chalupu a zjistěte dostupnost pobytu.">
   <meta name="twitter:image" content="https://birkenhaus.cz/assets/hero.webp">
-  <meta name="twitter:image:alt" content="Chalupa Birkenhaus Wellness při západu slunce">
+  <meta name="twitter:image:alt" content="Chalupa Birkenhaus Wellness pod hvězdnou oblohou">
   <link rel="icon" type="image/webp" sizes="16x16" href="assets/favicon-16.webp">
   <link rel="icon" type="image/webp" sizes="32x32" href="assets/favicon-32.webp">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
@@ -37,6 +37,8 @@
   "@type": "LodgingBusiness",
   "name": "Birkenhaus Wellness",
   "url": "https://birkenhaus.cz/",
+  "telephone": "+420 608 569 991",
+  "email": "info@birkenhaus.cz",
   "description": "Birkenhaus Wellness je roubená chalupa ve Vrchlabí v Krkonoších se soukromou saunou, venkovní vířivkou, zahradou a parkováním. Prohlédněte si chalupu a zjistěte dostupnost pobytu.",
   "image": [
     "https://birkenhaus.cz/assets/hero.webp",
@@ -121,6 +123,7 @@
         <a href="#home" aria-current="location" data-i18n="home">Domů</a>
         <a href="#about" data-i18n="about">O chalupě</a>
         <a href="#gallery" data-i18n="gallery">Fotogalerie</a>
+        <a href="#tips" data-i18n="tips">Tipy v okolí</a>
         <a href="#contact" data-i18n="contact">Kontakt</a>
       </nav>
       <div class="language">
@@ -154,41 +157,166 @@
     <section class="hero" id="home" tabindex="-1" aria-labelledby="home-title">
       <div class="hero-visual">
         <picture>
-          <source media="(max-width: 767px)" srcset="assets/hero-mobile.webp">
-          <img class="hero-photo" src="assets/hero.webp" width="2400" height="1600" fetchpriority="high" alt="">
+          <source media="(max-width: 1023px)" srcset="assets/hero-mobile.webp">
+          <img class="hero-photo" src="assets/hero.webp" width="5712" height="4284" fetchpriority="high" alt="">
         </picture>
       </div>
       <div class="wrap hero-content">
         <img class="hero-logo" src="assets/logo-840.webp" srcset="assets/logo-840.webp 840w, assets/logo.webp 1774w"
-          sizes="(max-width: 650px) 42vw, (max-width: 1023px) 250px, (max-width: 1439px) 30vw, 407px" width="1774"
+          sizes="(max-width: 650px) 50vw, (max-width: 1023px) 250px, (max-width: 1439px) 35vw, 500px" width="1774"
           height="887" alt="Birkenhaus Wellness">
         <h1 id="home-title" data-i18n="headline">Klidná chalupa v srdci Krkonoš</h1>
-        <p class="intro-text" data-i18n-rich="intro"><strong>Birkenhaus</strong> se nachází v Hartě, tiché části
-          <strong>Vrchlabí</strong>. Obklopená lesy a kopci, tato chalupa nabízí klid a soukromí i
-          malebné výhledy přímo z okna. Pokud se rozhodnete vyrazit na pěší túru nebo na cyklovýlet, nebudete muset
-          cestovat daleko. <strong>Vrchlabí</strong> nabízí nespočet možností. Stačí si vybrat.
-        </p>
-        <a class="booking-button hero-button" href="https://www.booking.com/hotel/cz/villa-harta-iv.cs.html"
-          data-booking-link data-reserve aria-controls="reserve" aria-expanded="false"><svg aria-hidden="true"
-            focusable="false">
-            <use href="assets/icons.svg#calendar"></use>
-          </svg><span data-i18n="availability">Zjistit dostupnost</span></a>
+        <div class="hero-controls">
+          <div class="hero-actions">
+            <a class="booking-button hero-button" href="https://www.booking.com/hotel/cz/villa-harta-iv.cs.html"
+              data-booking-link data-reserve aria-controls="reserve" aria-expanded="false">
+              <svg aria-hidden="true" focusable="false"><use href="assets/icons.svg#calendar"></use></svg>
+              <span data-i18n="availability">Zjistit dostupnost</span>
+            </a>
+            <button type="button" class="booking-button hero-button more-toggle" aria-controls="hero-more"
+              aria-expanded="false">
+              <svg aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron"></use></svg>
+              <span>Více o chalupě</span>
+            </button>
+          </div>
+          <div class="hero-more" id="hero-more">
+            <div class="hero-more-inner">
+              <p class="intro-text" data-i18n-rich="intro"><strong>Birkenhaus</strong> se nachází v Hartě, tiché části
+                <strong>Vrchlabí</strong>. Obklopená lesy a kopci nabízí klid, soukromí i malebné výhledy přímo z oken.
+                Na pěší túru nebo na cyklovýlet nemusíte jezdit daleko. Okolí <strong>Vrchlabí</strong> nabízí spoustu tras.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="wrap activities" aria-labelledby="activities-title">
       <h2 id="activities-title" data-i18n="activities" data-reveal>Na co se u nás můžete těšit</h2>
       <ul class="tiles activity-tiles">
-        <li data-reveal><img src="assets/sauna.svg" alt="" width="336" height="336" loading="lazy"
-            decoding="async"><span data-i18n="sauna">Sauna</span></li>
-        <li data-reveal><img src="assets/jacuzzi.svg" alt="" width="336" height="336" loading="lazy"
-            decoding="async"><span data-i18n="jacuzzi">Jacuzzi</span></li>
-        <li data-reveal><img src="assets/nature.svg" alt="" width="336" height="336" loading="lazy"
-            decoding="async"><span data-i18n="nature">Příroda</span></li>
-        <li data-reveal><img src="assets/hiking.svg" alt="" width="336" height="336" loading="lazy"
-            decoding="async"><span data-i18n="hiking">Turistika</span></li>
-        <li data-reveal><img src="assets/cycling.svg" alt="" width="336" height="336" loading="lazy"
-            decoding="async"><span data-i18n="cycling">Cyklistika</span></li>
+        <li data-reveal>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336">
+            <defs>
+              <g id="activity-sauna-cabin" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <g stroke-width="3.2">
+                  <path d="M92 101 117 83h119a8 8 0 0 1 8 8v151a8 8 0 0 1-8 8H117l-25-16z"/>
+                  <path d="M117 83v167"/>
+                  <rect x="128" y="95" width="104" height="143" rx="4"/>
+                </g>
+                <g stroke-width="2.8">
+                  <path d="M104 108v118"/>
+                  <rect x="139" y="114" width="18" height="60" rx="3"/>
+                  <path d="M148 124v40m61-18v19"/>
+                  <path d="M167 130q11-6 22 0m-22 14q15-7 30 0m-30 14q11-6 22 0"/>
+                  <path d="M141 198h76v10h-76zm5 10v17m66-17v17"/>
+                </g>
+              </g>
+              <filter id="activity-sauna-wide" x="-45%" y="-45%" width="190%" height="190%">
+                <feMorphology operator="dilate" radius="6"/>
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+              <filter id="activity-sauna-warm" x="-25%" y="-25%" width="150%" height="150%">
+                <feMorphology operator="dilate" radius="1.5"/>
+                <feGaussianBlur stdDeviation="4.2"/>
+              </filter>
+              <filter id="activity-sauna-near" x="-12%" y="-12%" width="124%" height="124%">
+                <feGaussianBlur stdDeviation="1.25"/>
+              </filter>
+            </defs>
+            <use href="#activity-sauna-cabin" stroke="#fa950d" filter="url(#activity-sauna-wide)" opacity=".8"/>
+            <use href="#activity-sauna-cabin" stroke="#ff9900" filter="url(#activity-sauna-warm)"/>
+            <use href="#activity-sauna-cabin" stroke="#ffc34b" filter="url(#activity-sauna-near)"/>
+            <use href="#activity-sauna-cabin" stroke="#ffe9a3"/>
+          </svg>
+          <span data-i18n="sauna">Sauna</span></li>
+        <li data-reveal>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336">
+            <defs>
+              <path id="activity-jacuzzi-tube" fill-rule="evenodd" d="M167.9,78.0 170.0,77.5 171.3,79.0 165.5,88.0 164.6,91.0 164.7,95.0 166.1,98.0 172.0,104.0 174.0,108.7 174.2,112.0 173.4,115.0 171.2,119.0 167.0,125.1 165.0,126.1 163.4,125.0 163.1,123.0 168.6,115.0 169.5,112.0 169.4,109.0 168.1,106.0 162.0,98.7 160.9,96.0 160.4,92.0 162.0,86.2Z M134.6,80.0 135.0,79.7 136.0,79.3 137.0,79.7 137.3,80.0 137.6,81.0 131.7,90.0 130.8,93.0 130.9,96.0 138.3,106.0 139.6,112.0 138.0,116.9 132.4,125.0 131.0,126.1 129.3,125.0 128.9,123.0 134.5,115.0 135.4,110.0 134.2,107.0 128.0,99.6 126.9,96.0 126.8,93.0 128.9,87.0Z M203.4,80.0 205.0,80.3 205.4,81.0 205.4,82.0 200.2,90.0 199.6,95.0 200.7,98.0 207.0,105.4 208.3,111.0 206.0,117.8 201.1,125.0 201.0,125.2 200.0,125.7 198.0,124.8 197.4,124.0 197.4,123.0 203.1,115.0 204.2,110.0 202.5,106.0 197.0,99.8 195.8,97.0 195.4,93.0 196.0,89.7 197.9,86.0Z M141.2,135.0 180.0,134.6 212.0,136.6 240.6,142.0 252.2,146.0 258.8,150.0 263.4,155.0 265.0,161.0 264.9,169.0 263.4,175.0 263.1,221.0 262.3,224.0 260.0,228.0 254.5,233.0 247.9,237.0 238.8,241.0 229.0,244.0 199.2,250.0 172.0,252.3 150.0,252.0 138.0,251.0 112.1,247.0 92.0,241.1 85.1,238.0 77.0,233.0 72.6,228.0 70.7,222.0 70.7,176.0 68.9,171.0 68.6,165.0 69.0,158.0 71.0,153.3 74.2,150.0 79.2,147.0 93.4,142.0 103.0,139.7 119.0,137.0Z M147.0,139.0 118.0,141.6 101.0,144.6 86.0,148.6 80.0,151.5 76.7,154.0 76.3,155.0 76.5,156.0 78.0,157.6 88.0,162.4 103.0,166.4 120.0,169.3 141.0,171.3 161.0,172.1 185.0,171.5 208.0,169.5 241.0,163.4 251.0,159.5 255.0,157.0 256.6,155.0 256.5,154.0 256.0,153.4 254.0,151.8 244.0,147.6 233.0,144.6 218.0,141.8 182.0,138.9Z M164.5,150.0 169.0,149.9 172.2,152.0 173.2,156.0 171.0,159.3 168.0,160.4 165.0,160.3 161.3,158.0 160.5,156.0 160.9,153.0Z M123.4,152.0 127.0,151.4 131.0,152.1 133.1,154.0 133.2,157.0 131.2,159.0 128.8,160.0 125.0,160.1 122.0,159.1 120.0,157.5 119.7,157.0 119.4,156.0 121.0,153.3Z M202.9,152.0 207.0,151.3 211.0,152.2 213.1,154.0 213.3,157.0 211.4,159.0 209.0,160.1 205.0,160.2 202.0,159.2 199.5,157.0 199.1,156.0 199.2,155.0 200.8,153.0Z M166.0,152.8 164.0,154.0 163.8,156.0 166.0,157.7 167.0,157.7 168.0,157.5 169.5,156.0 169.7,155.0 169.4,154.0Z M126.0,154.0 123.8,155.0 123.7,156.0 125.0,157.3 128.0,157.5 129.9,156.0 129.7,155.0 129.0,154.4Z M206.0,153.8 203.7,155.0 203.5,156.0 204.0,156.7 206.0,157.5 209.0,156.9 209.7,156.0 209.6,155.0 209.0,154.3Z M259.0,159.7 254.1,163.0 249.0,165.0 230.9,170.0 213.0,173.2 185.0,176.1 153.0,176.3 134.0,175.2 118.0,173.2 104.7,171.0 89.2,167.0 81.0,164.1 74.0,160.1 73.2,161.0 73.1,162.0 73.1,169.0 73.2,170.0 73.4,171.0 74.7,173.0 83.0,178.2 94.0,182.4 107.0,185.6 137.0,189.7 160.0,190.7 182.0,190.5 199.0,189.2 221.0,186.2 233.0,183.5 247.0,179.2 254.0,175.7 259.5,171.0 260.4,168.0 260.5,162.0 260.5,161.0 260.2,160.0 260.0,159.8Z M76.0,179.6 74.9,182.0 75.0,220.0 75.7,225.0 80.0,229.6 88.0,234.4 100.0,239.3 111.0,242.4 134.0,246.5 158.0,248.2 177.0,247.9 202.0,245.5 218.0,242.4 238.0,236.5 245.0,233.5 254.0,228.4 257.0,225.7 258.5,223.0 258.7,182.0 258.0,179.3 257.0,179.2 251.0,182.2 240.0,186.0 218.8,191.0 195.1,194.0 169.0,195.2 136.2,194.0 114.0,191.2 92.1,186.0Z M238.4,191.0 241.0,190.6 242.3,193.0 240.4,196.0 241.0,196.3 241.4,197.0 241.8,198.0 241.9,199.0 242.0,231.8 241.0,233.6 240.0,233.8 239.0,233.7 238.1,233.0 238.0,232.8 237.8,232.0 237.9,199.0 239.6,196.0 237.8,193.0Z M93.9,196.0 95.0,196.0 95.9,197.0 96.0,198.0 96.0,232.0 95.4,234.0 95.0,234.3 94.0,234.5 93.0,234.3 92.6,234.0 91.8,232.0 91.9,198.0 92.0,197.8 92.3,197.0 93.0,196.4Z M124.8,202.0 126.1,202.0 127.3,204.0 127.4,240.0 127.3,241.0 127.0,241.4 126.0,241.9 125.0,241.9 124.0,241.5 123.5,241.0 123.3,240.0 123.4,204.0Z M207.1,202.0 209.0,202.4 209.4,203.0 209.6,204.0 209.5,240.0 209.3,241.0 209.0,241.3 208.0,241.7 207.0,241.7 206.0,241.0 206.0,241.0 205.8,240.0 205.8,204.0Z"/>
+              <filter id="activity-jacuzzi-wide" x="-45%" y="-45%" width="190%" height="190%">
+                <feMorphology operator="dilate" radius="6"/>
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+              <filter id="activity-jacuzzi-warm" x="-25%" y="-25%" width="150%" height="150%">
+                <feMorphology operator="dilate" radius="1.5"/>
+                <feGaussianBlur stdDeviation="4.2"/>
+              </filter>
+              <filter id="activity-jacuzzi-near" x="-12%" y="-12%" width="124%" height="124%">
+                <feGaussianBlur stdDeviation="1.25"/>
+              </filter>
+            </defs>
+            <use href="#activity-jacuzzi-tube" fill="#fa950d" filter="url(#activity-jacuzzi-wide)" opacity=".8"/>
+            <use href="#activity-jacuzzi-tube" fill="#ff9900" filter="url(#activity-jacuzzi-warm)"/>
+            <use href="#activity-jacuzzi-tube" fill="#ffc34b" filter="url(#activity-jacuzzi-near)"/>
+            <use href="#activity-jacuzzi-tube" fill="#ffe9a3"/>
+          </svg>
+          <span data-i18n="jacuzzi">Jacuzzi</span></li>
+        <li data-reveal>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336">
+            <defs>
+              <path id="activity-nature-tube" fill-rule="evenodd" d="M166.0,75.0 168.0,74.3 170.0,76.4 201.0,131.4 202.0,132.0 203.0,131.5 213.0,119.1 215.0,118.7 215.6,119.0 216.0,119.4 256.2,186.0 258.1,190.0 257.0,192.1 255.0,191.9 252.9,189.0 215.0,126.0 215.0,126.0 214.0,125.5 213.0,125.9 212.9,126.0 203.0,139.3 202.1,140.0 202.0,140.1 200.2,139.0 168.0,82.2 167.0,82.3 165.6,84.0 152.0,109.1 152.5,110.0 153.0,110.4 158.0,111.6 166.2,107.0 167.0,106.7 168.0,106.7 177.0,111.2 181.0,112.0 182.0,112.7 182.2,113.0 182.0,113.4 181.7,114.0 177.9,116.0 167.0,110.7 158.0,115.8 157.0,115.9 156.0,115.7 151.0,113.5 150.0,113.3 149.0,113.7 132.0,142.5 131.6,143.0 131.0,143.4 130.0,143.3 128.6,142.0 128.3,141.0 128.6,140.0 130.6,136.0Z M118.2,121.0 120.4,121.0 129.4,130.0 130.0,130.7 130.2,131.0 130.5,132.0 130.1,133.0 129.0,134.2 128.0,134.3 121.0,127.7 120.0,127.1 119.0,127.3 118.3,128.0 82.0,185.0 80.0,187.4 79.0,187.7 78.0,187.2 77.8,187.0 77.5,186.0 79.0,182.6Z M173.4,155.0 174.0,154.7 175.0,154.8 175.3,155.0 176.0,155.9 192.6,182.0 192.9,183.0 192.4,184.0 187.0,184.8 186.7,185.0 186.2,186.0 198.4,206.0 198.2,207.0 198.0,207.1 191.0,207.8 190.6,208.0 190.0,209.0 206.9,233.0 206.7,234.0 206.0,234.6 205.0,234.7 179.0,230.1 178.0,230.1 177.0,230.6 176.1,256.0 176.0,256.2 175.3,257.0 175.0,257.1 174.0,257.2 173.6,257.0 173.0,256.5 172.7,256.0 172.6,255.0 171.8,231.0 169.0,230.5 143.0,235.4 141.0,234.2 140.8,234.0 140.7,233.0 159.4,209.0 159.1,208.0 159.0,207.9 158.0,207.6 150.0,207.2 148.9,206.0 149.0,205.7 149.2,205.0 162.5,186.0 162.2,185.0 162.0,184.9 161.0,184.5 155.9,184.0 155.3,183.0 155.6,182.0Z M173.0,163.0 162.3,180.0 162.7,181.0 163.0,181.2 164.0,181.4 169.0,181.6 169.8,182.0 169.8,183.0 156.6,202.0 158.0,203.4 168.0,204.0 168.1,204.0 168.4,205.0 151.4,227.0 150.9,229.0 153.0,229.3 175.0,225.4 197.0,228.9 197.9,228.0 197.5,227.0 180.8,205.0 180.9,204.0 181.0,204.0 182.0,203.8 190.0,203.9 191.0,203.5 191.4,203.0 191.3,202.0 179.3,183.0 179.2,182.0 180.0,181.6 185.4,181.0 185.9,180.0 185.5,179.0 175.7,163.0 175.0,162.2 174.0,162.0Z M105.0,177.0 106.0,176.4 107.0,176.6 109.0,178.6 123.0,199.8 122.5,201.0 118.0,201.8 117.8,202.0 117.7,203.0 126.0,213.8 128.4,218.0 127.0,219.1 121.0,219.7 120.6,220.0 120.5,221.0 130.6,233.0 137.4,243.0 137.0,243.8 136.8,244.0 136.0,244.4 135.0,244.4 110.0,240.1 108.6,242.0 108.5,257.0 107.0,258.6 106.0,258.6 105.0,258.1 104.9,258.0 104.5,257.0 104.1,242.0 103.0,240.3 77.8,244.0 76.0,243.7 75.5,243.0 75.5,242.0 76.0,241.1 81.0,234.3 91.9,221.0 92.0,220.0 92.0,220.0 92.0,220.0 91.0,219.3 86.0,219.0 85.0,218.8 84.0,218.0 94.6,203.0 94.2,202.0 94.0,201.8 89.0,201.1 88.9,201.0 88.7,200.0Z M106.0,183.5 95.7,197.0 97.0,198.3 102.0,198.8 102.2,199.0 102.1,200.0 91.9,214.0 92.0,214.6 92.1,215.0 93.0,215.4 100.0,215.6 100.7,216.0 100.6,217.0 83.7,238.0 85.0,239.0 88.0,238.7 106.6,235.0 128.0,239.2 128.4,239.0 128.5,238.0 128.0,237.2 127.8,237.0 111.7,217.0 111.6,216.0 112.0,215.7 119.0,215.3 120.0,215.0 120.1,215.0 120.5,214.0 110.6,200.0 110.4,199.0 111.0,198.4 115.3,198.0 116.0,197.0 115.7,196.0 108.2,185.0Z M230.0,187.0 232.0,186.7 232.3,187.0 233.0,187.7 246.4,208.0 246.6,209.0 244.0,210.5 243.4,211.0 243.4,212.0 251.8,225.0 251.0,225.7 250.0,225.9 247.0,226.0 246.9,226.0 246.1,227.0 259.7,246.0 259.1,247.0 259.0,247.1 255.0,247.0 235.0,243.4 233.6,245.0 233.2,258.0 231.0,259.2 229.5,258.0 229.2,245.0 228.0,243.5 206.0,247.3 205.0,247.3 204.5,247.0 204.0,246.4 203.8,246.0 203.8,245.0 204.0,244.6 217.8,227.0 217.5,226.0 217.0,225.8 212.0,225.4 211.3,225.0 211.1,224.0 220.2,212.0 220.4,211.0 220.0,210.4 216.0,209.0 216.0,209.0 215.8,208.0Z M231.0,193.2 223.0,205.0 223.0,205.6 223.0,206.0 223.0,206.0 224.0,206.7 226.3,207.0 227.0,207.3 227.5,208.0 219.9,220.0 219.9,221.0 220.0,221.1 221.0,221.6 226.0,222.0 226.1,222.0 226.6,223.0 213.2,241.0 214.0,241.6 215.0,241.7 232.0,238.6 251.0,242.2 251.2,242.0 251.4,241.0 251.0,240.5 250.7,240.0 236.6,223.0 237.0,222.2 242.5,222.0 243.0,221.9 244.0,221.0 234.9,208.0 235.0,207.7 235.9,207.0 240.0,206.2 240.2,206.0 240.2,205.0 232.6,194.0 232.0,193.3Z"/>
+              <filter id="activity-nature-wide" x="-45%" y="-45%" width="190%" height="190%">
+                <feMorphology operator="dilate" radius="6"/>
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+              <filter id="activity-nature-warm" x="-25%" y="-25%" width="150%" height="150%">
+                <feMorphology operator="dilate" radius="1.5"/>
+                <feGaussianBlur stdDeviation="4.2"/>
+              </filter>
+              <filter id="activity-nature-near" x="-12%" y="-12%" width="124%" height="124%">
+                <feGaussianBlur stdDeviation="1.25"/>
+              </filter>
+            </defs>
+            <use href="#activity-nature-tube" fill="#fa950d" filter="url(#activity-nature-wide)" opacity=".8"/>
+            <use href="#activity-nature-tube" fill="#ff9900" filter="url(#activity-nature-warm)"/>
+            <use href="#activity-nature-tube" fill="#ffc34b" filter="url(#activity-nature-near)"/>
+            <use href="#activity-nature-tube" fill="#ffe9a3"/>
+          </svg>
+          <span data-i18n="nature">Příroda</span></li>
+        <li data-reveal>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336">
+            <defs>
+              <path id="activity-hiking-tube" fill-rule="evenodd" d="M171.4,78.0 178.0,77.1 185.5,79.0 192.0,84.1 195.0,90.3 195.2,98.0 192.0,105.1 187.0,109.1 176.9,112.0 183.3,120.0 186.5,133.0 188.6,138.0 191.0,141.1 196.0,144.6 215.0,152.0 217.0,154.0 218.5,157.0 218.6,162.0 215.3,168.0 227.0,248.5 227.3,255.0 225.0,255.7 223.7,254.0 211.2,170.0 210.0,168.9 202.0,168.2 193.5,166.0 177.0,157.6 176.3,158.0 176.0,158.3 174.6,162.0 172.5,175.0 175.6,180.0 190.0,198.2 193.0,204.0 196.0,218.0 199.7,244.0 199.3,248.0 198.0,251.3 194.0,255.3 189.0,256.9 183.0,256.1 178.0,252.7 175.0,246.1 171.5,224.0 169.1,213.0 167.2,210.0 161.0,203.5 159.0,202.6 154.0,217.2 127.0,251.5 124.0,254.3 121.0,255.7 117.0,256.1 114.0,255.4 110.0,253.2 107.0,249.8 105.5,245.0 105.9,240.0 108.0,235.9 130.2,208.0 133.5,194.0 136.9,173.0 136.0,170.8 129.0,171.4 123.3,170.0 120.0,168.2 117.0,165.4 115.1,162.0 114.7,159.0 117.0,148.9 126.0,124.0 131.2,118.0 135.1,116.0 141.0,114.8 144.7,115.0 151.0,117.4 152.0,117.6 153.0,117.4 159.0,111.7 167.1,109.0 163.0,104.2 161.3,101.0 160.0,96.1 160.0,91.9 161.0,88.0 164.0,83.2 167.4,80.0Z M173.0,82.0 169.0,83.9 165.5,88.0 164.1,93.0 164.7,98.0 168.1,103.0 173.0,106.2 179.0,106.8 184.0,105.4 188.3,102.0 190.4,98.0 190.9,93.0 189.9,89.0 187.0,85.2 183.0,82.6 179.0,81.4Z M163.0,114.9 159.0,117.4 156.6,121.0 146.5,154.0 142.5,169.0 141.9,175.0 152.6,188.0 167.0,203.4 173.0,211.0 176.0,223.1 179.4,246.0 181.0,249.0 183.2,251.0 186.0,252.3 189.0,252.3 193.0,250.0 194.4,248.0 195.1,245.0 190.2,209.0 187.3,202.0 169.9,180.0 167.7,176.0 167.7,173.0 171.6,152.0 167.0,141.0 168.0,139.7 169.0,139.1 170.0,139.2 170.9,140.0 171.0,140.1 174.1,147.0 178.0,152.0 186.0,158.1 194.0,161.7 204.0,164.3 210.0,164.4 213.9,162.0 214.6,160.0 214.6,159.0 214.5,158.0 213.4,156.0 211.0,154.3 197.0,150.1 189.7,146.0 183.6,139.0 181.9,134.0 180.3,125.0 177.7,120.0 174.0,116.7 170.0,114.8 167.0,114.3Z M136.0,119.9 133.0,121.4 130.4,125.0 126.4,135.0 119.0,158.0 119.5,161.0 121.8,164.0 125.0,165.7 129.0,166.7 134.0,166.5 138.4,164.0 150.5,124.0 149.9,122.0 145.0,119.7 140.0,119.3Z M141.0,182.3 140.4,183.0 140.0,184.0 135.4,207.0 134.2,210.0 127.0,220.0 113.6,236.0 110.5,241.0 109.9,244.0 110.5,247.0 112.0,249.2 115.0,251.1 120.0,251.4 123.0,249.4 145.3,222.0 149.3,216.0 151.5,211.0 154.5,198.0 154.5,197.0 154.2,196.0 143.0,183.6Z"/>
+              <filter id="activity-hiking-wide" x="-45%" y="-45%" width="190%" height="190%">
+                <feMorphology operator="dilate" radius="6"/>
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+              <filter id="activity-hiking-warm" x="-25%" y="-25%" width="150%" height="150%">
+                <feMorphology operator="dilate" radius="1.5"/>
+                <feGaussianBlur stdDeviation="4.2"/>
+              </filter>
+              <filter id="activity-hiking-near" x="-12%" y="-12%" width="124%" height="124%">
+                <feGaussianBlur stdDeviation="1.25"/>
+              </filter>
+            </defs>
+            <use href="#activity-hiking-tube" fill="#fa950d" filter="url(#activity-hiking-wide)" opacity=".8"/>
+            <use href="#activity-hiking-tube" fill="#ff9900" filter="url(#activity-hiking-warm)"/>
+            <use href="#activity-hiking-tube" fill="#ffc34b" filter="url(#activity-hiking-near)"/>
+            <use href="#activity-hiking-tube" fill="#ffe9a3"/>
+          </svg>
+          <span data-i18n="hiking">Turistika</span></li>
+        <li data-reveal>
+          <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336">
+            <defs>
+              <path id="activity-cycling-tube" fill-rule="evenodd" d="M178.3,87.0 181.0,86.1 198.0,86.1 203.0,87.6 206.0,90.2 208.1,96.0 207.0,104.0 225.0,153.1 226.0,153.7 227.0,153.7 234.0,152.6 242.0,152.5 254.6,155.0 261.3,158.0 267.4,162.0 273.0,166.8 277.0,171.7 281.0,178.2 284.0,186.1 285.3,192.0 285.8,200.0 285.0,209.3 283.1,217.0 281.0,222.1 277.0,228.3 269.2,237.0 260.4,243.0 249.1,247.0 238.0,248.3 226.8,247.0 215.8,243.0 207.0,237.1 198.9,228.0 194.9,221.0 192.0,211.8 190.9,204.0 191.1,194.0 194.9,181.0 201.0,171.0 208.8,163.0 219.0,156.2 219.2,156.0 219.8,155.0 218.6,150.0 213.7,137.0 212.0,135.5 198.7,152.0 167.5,193.0 167.2,194.0 167.2,195.0 168.6,199.0 168.7,202.0 167.3,206.0 165.0,208.5 161.0,210.2 157.0,210.3 152.2,208.0 148.0,203.2 142.0,203.5 140.9,205.0 140.0,211.5 138.0,218.4 135.0,224.5 131.0,230.3 126.0,235.9 121.0,240.0 108.6,246.0 99.4,248.0 89.6,248.0 79.8,246.0 72.6,243.0 67.7,240.0 60.7,234.0 55.0,227.0 51.0,219.2 48.0,208.7 47.2,200.0 48.0,190.1 51.0,180.7 56.0,172.0 61.2,166.0 67.0,160.9 75.7,156.0 82.0,153.7 90.0,152.5 98.0,152.5 109.0,154.7 118.0,158.3 120.0,157.0 132.1,139.0 132.7,136.0 126.0,118.4 124.0,117.5 110.2,117.0 108.9,115.0 110.0,112.9 143.0,112.8 146.0,113.7 146.3,114.0 146.7,115.0 145.9,117.0 133.0,117.7 131.7,119.0 137.7,135.0 139.0,136.1 208.0,124.4 208.4,122.0 203.1,107.0 203.0,106.8 202.0,106.2 199.0,106.6 197.2,105.0 197.2,104.0 198.0,103.0 202.6,99.0 203.1,96.0 202.2,93.0 200.0,91.3 198.0,90.7 179.0,90.4 177.8,89.0Z M204.0,129.9 164.0,136.5 140.9,141.0 140.4,142.0 140.6,143.0 158.0,190.1 162.0,190.8 163.0,190.4 163.4,190.0 207.6,133.0 209.0,129.9 208.0,129.3Z M134.0,144.8 123.5,160.0 123.1,161.0 123.2,162.0 129.2,168.0 136.1,179.0 139.2,187.0 141.3,198.0 142.0,198.6 143.0,198.9 148.0,198.7 152.3,193.0 152.9,192.0 152.9,191.0 136.4,145.0 136.0,144.5 135.0,144.2Z M91.0,156.9 82.0,158.5 74.0,161.8 67.0,166.4 61.5,172.0 56.5,180.0 53.7,187.0 51.8,198.0 52.0,205.0 53.3,212.0 56.5,220.0 61.6,228.0 68.0,234.4 74.0,238.5 81.0,241.7 91.0,243.6 100.0,243.6 106.0,242.3 113.0,239.4 119.0,235.8 124.4,231.0 129.5,224.0 132.6,218.0 135.2,210.0 135.9,205.0 135.5,204.0 135.0,203.6 134.0,203.3 95.0,203.4 94.0,203.4 93.0,203.2 92.7,203.0 92.0,202.3 91.5,200.0 93.0,196.5 112.5,168.0 114.9,163.0 111.0,160.5 103.0,157.9Z M238.0,157.0 229.0,158.2 228.0,158.6 227.6,159.0 227.4,160.0 241.0,199.5 240.7,202.0 240.0,202.5 239.0,202.8 237.1,201.0 223.2,163.0 222.0,161.3 221.0,161.1 212.2,166.0 203.6,175.0 200.6,180.0 197.6,187.0 195.2,200.0 195.4,206.0 197.7,215.0 201.5,223.0 206.5,230.0 211.0,234.4 219.0,239.5 226.0,242.4 235.0,244.0 244.0,243.6 252.0,241.7 259.0,238.5 266.0,233.5 271.3,228.0 276.5,220.0 280.3,210.0 281.5,202.0 281.1,194.0 278.6,184.0 275.2,177.0 269.8,170.0 262.0,163.5 254.0,159.6 247.0,157.5Z M120.0,166.8 117.5,169.0 105.7,186.0 99.1,196.0 99.0,198.3 100.0,198.7 101.0,198.8 121.0,198.8 134.0,198.6 135.0,198.3 135.4,198.0 135.8,197.0 135.8,196.0 134.4,188.0 131.2,180.0 126.1,172.0Z M157.0,195.4 154.0,198.0 153.5,202.0 154.8,204.0 157.0,205.2 161.0,205.3 162.7,204.0 163.8,202.0 163.6,198.0 161.0,195.4Z"/>
+              <filter id="activity-cycling-wide" x="-45%" y="-45%" width="190%" height="190%">
+                <feMorphology operator="dilate" radius="6"/>
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+              <filter id="activity-cycling-warm" x="-25%" y="-25%" width="150%" height="150%">
+                <feMorphology operator="dilate" radius="1.5"/>
+                <feGaussianBlur stdDeviation="4.2"/>
+              </filter>
+              <filter id="activity-cycling-near" x="-12%" y="-12%" width="124%" height="124%">
+                <feGaussianBlur stdDeviation="1.25"/>
+              </filter>
+            </defs>
+            <use href="#activity-cycling-tube" fill="#fa950d" filter="url(#activity-cycling-wide)" opacity=".8"/>
+            <use href="#activity-cycling-tube" fill="#ff9900" filter="url(#activity-cycling-warm)"/>
+            <use href="#activity-cycling-tube" fill="#ffc34b" filter="url(#activity-cycling-near)"/>
+            <use href="#activity-cycling-tube" fill="#ffe9a3"/>
+          </svg>
+          <span data-i18n="cycling">Cyklistika</span></li>
       </ul>
     </section>
 
@@ -198,57 +326,60 @@
           <h2 class="section-title" id="about-title" data-i18n="about" data-reveal>O chalupě</h2>
           <div class="about-copy" data-reveal>
             <p data-i18n-rich="about1"><strong>Birkenhaus</strong> disponuje <strong>čtyřmi ložnicemi</strong> a
-              <strong>třemi koupelnami</strong>. V jedné z ložnic se nachází <strong>infrasauna</strong>. Hlavním
+              <strong>třemi koupelnami</strong>. V jedné z ložnic se nachází <strong>vnitřní infrasauna</strong>. Hlavním
               prostorem je společenská místnost s <strong>krbem</strong>, <strong>šipkami</strong> a <strong>stolním
                 fotbálkem</strong>. Hned vedle najdete jídelnu s plně vybavenou kuchyní a stolem, ke kterému se vejde i
               větší skupina.
             </p>
           </div>
-          <figure data-reveal><img src="assets/about-1.webp" alt="Společenská místnost s krbem a koženými křesly"
-              data-i18n-alt="about-1" width="1152" height="768" loading="lazy" decoding="async"></figure>
+          <figure data-reveal><img src="assets/about-1.webp" alt="Roubená chalupa Birkenhaus v zasněžené zahradě"
+            data-i18n-alt="about-1" width="1024" height="683" loading="lazy" decoding="async"></figure>
         </div>
-        <figure class="wide-photo" data-reveal><img src="assets/about-2.webp" alt="Světlá podkrovní ložnice"
+        <figure class="wide-photo" data-reveal><img src="assets/about-2.webp" alt="Společenská místnost s krbem a koženými křesly"
             data-i18n-alt="about-2" width="1152" height="768" loading="lazy" decoding="async"></figure>
         <div class="about-pair about-reverse">
           <figure data-reveal><img src="assets/about-3.webp" alt="Jídelna s dlouhým dřevěným stolem a kuchyní"
-              data-i18n-alt="about-3" width="1152" height="768" loading="lazy" decoding="async"></figure>
+            data-i18n-alt="about-3" width="1152" height="768" loading="lazy" decoding="async"></figure>
           <div class="about-copy" data-reveal>
-            <p data-i18n-rich="about2">K rozlehlé zahradě patří <strong>prostorná terasa</strong> s posezením a
-              <strong>grilem</strong>. Pár kroků od dveří na vás čeká <strong>vířivka</strong> a pro ty nejmladší je tu
-              <strong>dětské hřiště</strong> s houpačkami a skluzavkou.
-            </p>
-            <p data-i18n="about3">Ať už nás navštívíte v létě nebo v zimě, v okolí chalupy je spousta míst, kde můžete
-              trávit čas tím, co vás baví.</p>
+            <p data-i18n-rich="about2"><strong>Parkovací místa</strong> jen pro vás jsou samozřejmostí.
+              <strong>Bezplatná Wi-Fi</strong> pokrývá celý objekt a v hlavní společenské místnosti je <strong>televize</strong>.</p>
+            <p data-i18n="about2Extra">Ani mladší návštěvníci se uvnitř nebudou nudit. Děti tu najdou hračky,
+              deskové hry a knížky pro zkrácení dlouhé chvíle.</p>
           </div>
         </div>
-        <ul class="tiles amenities" data-i18n-label="amenities" aria-label="Vybavení">
-          <li data-reveal><img src="assets/wifi.svg" alt="" width="336" height="336" loading="lazy"
-              decoding="async"><span data-i18n="wifi">Wi-Fi</span></li>
-          <li data-reveal><img src="assets/tv.svg" alt="" width="336" height="336" loading="lazy" decoding="async"><span
-              data-i18n="tv">TV</span></li>
+        <ul class="tiles activity-tiles amenities" data-i18n-label="amenities" aria-label="Vybavení">
+          <li data-reveal><img src="assets/playground.svg" alt="" width="336" height="336" loading="lazy"
+              decoding="async"><span data-i18n="playground">Dětské hřiště</span></li>
+          <li data-reveal><img src="assets/darts.svg" alt="" width="336" height="336" loading="lazy"
+              decoding="async"><span data-i18n="darts">Šipky</span></li>
+          <li data-reveal><img src="assets/foosball.svg" alt="" width="336" height="336" loading="lazy"
+              decoding="async"><span data-i18n="foosball">Stolní fotbálek</span></li>
+          <li data-reveal><img src="assets/wifi-tv.svg" alt="" width="336" height="336" loading="lazy"
+              decoding="async"><span data-i18n="wifiTv">Wi-Fi a TV</span></li>
           <li data-reveal><img src="assets/parking.svg" alt="" width="336" height="336" loading="lazy"
-              decoding="async"><span data-i18n="parking">Parkovací místo</span></li>
+              decoding="async"><span data-i18n="parking">Parkovací místa</span></li>
         </ul>
-        <figure class="wide-photo" data-reveal><img src="assets/about-4.webp" alt="Venkovní vířivka u chalupy"
-            data-i18n-alt="about-4" width="1024" height="768" loading="lazy" decoding="async"></figure>
-        <div class="about-pair">
+        <div class="about-pair about-garden">
           <div class="about-copy" data-reveal>
-            <p data-i18n-rich="about4"><strong>Hory</strong> a <strong>kopce</strong> v okolí nejsou jen na koukání.
-              Můžete vyrazit na <strong>kolo</strong> či <strong>lyže</strong> do blízkých kopců nebo se vydat do
-              nedalekého <strong>Špindlerova Mlýna</strong>. Samotné <strong>Vrchlabí</strong> nabízí
-              <strong>aquacentrum</strong>, <strong>fotbalový</strong> a <strong>hokejový stadion</strong>, v zimě
-              <strong>běžecké tratě</strong> a také <strong>historické</strong> a <strong>kulturní památky</strong>.
-            </p>
+            <p data-i18n-rich="about3">K rozlehlé zahradě patří <strong>prostorná terasa</strong> s posezením a
+              <strong>grilem</strong>. Pár kroků od dveří na vás čeká <strong>vířivka</strong> a pro ty nejmenší je tu
+              <strong>dětské hřiště</strong> s houpačkami a skluzavkou.</p>
+            <p data-i18n="about3Extra">Své mazlíčky můžete vzít s sebou. Na zahradě mají dostatek místa k pohybu
+              a nedaleké lesy lákají ke společným procházkám.</p>
           </div>
-          <figure data-reveal><img src="assets/about-5.webp" alt="Letecký pohled na hřebeny Krkonoš"
-              data-i18n-alt="about-5" width="1170" height="756" loading="lazy" decoding="async"></figure>
+          <figure data-reveal><img src="assets/about-4.webp" alt="Stolní fotbálek ve společenské místnosti"
+            data-i18n-alt="about-4" width="1800" height="1200" loading="lazy" decoding="async"></figure>
         </div>
-        <figure class="wide-photo" data-reveal><img src="assets/about-6.webp" alt="Vrchlabský zámek a zámecký park"
-            data-i18n-alt="about-6" width="2000" height="1333" loading="lazy" decoding="async"></figure>
-        <div class="about-copy about-last" data-reveal>
-          <p data-i18n-rich="about5">Ať už se rozhodnete jakkoliv, <strong>Birkenhaus</strong> vás přivítá zpět moderním
-            pohodlím a tradičním vzhledem. Tady můžete v klidu dobít baterky a naplánovat, jaké dobrodružství podniknete
-            zítra.</p>
+        <figure class="wide-photo" data-reveal><img src="assets/about-5.webp" alt="Venkovní vířivka u chalupy"
+            data-i18n-alt="about-5" width="1024" height="768" loading="lazy" decoding="async"></figure>
+        <div class="about-pair about-reverse">
+          <figure data-reveal><img src="assets/about-6.webp" alt="Terč na šipky ve společenské místnosti"
+            data-i18n-alt="about-6" width="1799" height="1200" loading="lazy" decoding="async"></figure>
+          <div class="about-copy" data-reveal>
+            <p data-i18n="about4">Ať už nás navštívíte v létě nebo v zimě, v okolí chalupy najdete spoustu míst,
+              kde můžete trávit čas tím, co vás baví.</p>
+            <p data-i18n="about4Extra">Těšíme se na vaši návštěvu.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -279,14 +410,100 @@
       </div>
     </section>
 
-    <section class="contact surface" id="contact" aria-labelledby="contact-title">
+    <section class="tips surface" id="tips" aria-labelledby="tips-title">
+      <div class="wrap">
+        <h2 class="section-title" id="tips-title" data-i18n="tips" data-reveal>Tipy v okolí</h2>
+        <p class="tips-intro" data-i18n="tipsIntro" data-reveal>Birkenhaus leží v odlehlejší části Vrchlabí.
+          Do centra i do okolních měst se odtud můžete vydat za památkami, dobrým jídlem i sportem.
+          Tady jsou naše tipy na místa, která stojí za návštěvu.</p>
+        <div class="tips-list">
+        <article class="tip" data-reveal>
+          <img src="assets/tips-1.webp" alt="" width="719" height="473" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip1Title">Vrchlabský zámek a zámecký park</h3>
+            <p data-i18n="tip1Text">Renesanční zámek z roku 1546 stojí na místě někdejší vodní tvrze. Procházku kolem něj můžete spojit s návštěvou zámeckého parku.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-2.webp" alt="" width="1291" height="861" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip2Title">Botta Caffe</h3>
+            <p data-i18n="tip2Text">Restaurace v centru Vrchlabí se sezónní kuchyní, místními surovinami a inspirací ze zahraničí. Hodí se na oběd při procházce městem i na večeři.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-3.webp" alt="" width="690" height="460" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip3Title">Augustiniánský klášter a Muzeum Krkonoš</h3>
+            <p data-i18n="tip3Text">V bývalém barokním klášteře se seznámíte s přírodou a historií Krkonoš. Po návštěvě muzea se můžete projít klášterní zahradou.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-4.webp" alt="" width="1065" height="710" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip4Title">Skiareál Herlíkovice–Bubákov</h3>
+            <p data-i18n="tip4Text">Dva propojené areály s jedním skipasem a zhruba 12 kilometry sjezdovek. Vyberou si tu rodiny s dětmi i rekreační lyžaři.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-5.webp" alt="" width="1590" height="1060" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip5Title">Aquacentrum Vrchlabí</h3>
+            <p data-i18n="tip5Text">Ve Vejsplachách najdete 25metrový plavecký bazén, relaxační bazén, dětské skluzavky a 60metrový tobogán. Dobrá volba pro rodiny i za deště.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-6.webp" alt="" width="1447" height="964" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip6Title">Kostel svatého Vavřince</h3>
+            <p data-i18n="tip6Text">Novogotický kostel z konce 19. století poznáte podle štíhlé 60metrové věže. K nejstarším předmětům v interiéru patří měděná křtitelnice z roku 1566.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-7.webp" alt="" width="1800" height="1200" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip7Title">Pivovarská bašta</h3>
+            <p data-i18n="tip7Text">V pivovarské restauraci v Hořejším Vrchlabí můžete ochutnat pivo z místního minipivovaru Krkonošský medvěd. Dobrá zastávka po výletě směrem na Špindlerův Mlýn.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-8.webp" alt="" width="692" height="460" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip8Title">Čtyři historické domky</h3>
+            <p data-i18n="tip8Text">Dřevěné štítové domky s podloubím na náměstí Míru připomínají, jak Vrchlabí vypadalo v 17. století. Během rekonstrukce muzejní expozice si je můžete prohlédnout zvenčí.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-9.webp" alt="" width="788" height="525" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip9Title">Špindlerův Mlýn</h3>
+            <p data-i18n="tip9Text">V zimě láká na sjezdovky ve Svatém Petru a na Medvědíně. V létě můžete vyjet lanovkou na Medvědín a pokračovat pěšky směrem k prameni Labe. Na kratší procházku se hodí okolí Labské přehrady.</p>
+          </div>
+        </article>
+        <article class="tip" data-reveal>
+          <img src="assets/tips-10.webp" alt="" width="764" height="536" loading="lazy" decoding="async">
+          <div class="tip-copy">
+            <h3 data-i18n="tip10Title">Jilemnice</h3>
+            <p data-i18n="tip10Text">Projděte se z historického náměstí do Zvědavé uličky s roubenými domky a zastavte se v Krkonošském muzeu v bývalém harrachovském zámku. Dozvíte se tam víc o počátcích lyžování v Krkonoších.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
         <h2 class="section-title" id="contact-title" data-i18n="contact" data-reveal>Kontakt</h2>
         <div class="contact-links">
           <a class="contact-link contact-booking" href="https://www.booking.com/hotel/cz/villa-harta-iv.cs.html"
             data-booking-link data-reveal><img src="assets/booking.webp" width="1250" height="208"
               alt="Booking.com"></a>
-          <a class="contact-link contact-email" href="mailto:info@birkenhaus.cz" data-reveal><svg aria-hidden="true"
+          <a class="contact-link" href="tel:+420608569991" data-i18n-label="phone"
+            aria-label="Zavolat na +420 608 569 991" data-reveal><svg aria-hidden="true" focusable="false">
+              <use href="assets/icons.svg#phone"></use>
+            </svg><span>+420 608 569 991</span></a>
+          <a class="contact-link" href="mailto:info@birkenhaus.cz" data-i18n-label="email"
+            aria-label="Napsat na info@birkenhaus.cz" data-reveal><svg aria-hidden="true"
               focusable="false">
               <use href="assets/icons.svg#mail"></use>
             </svg><span>info@birkenhaus.cz</span></a>
@@ -318,12 +535,13 @@
 
   <footer class="site-footer" id="site-footer">
     <div class="wrap footer-layout">
-      <a href="#home" class="footer-logo"><img src="assets/logo-840.webp" alt="Birkenhaus Wellness" width="1774"
-          height="887" loading="lazy"></a>
+      <a href="#home" class="footer-logo"><img src="assets/logo-840.webp" alt="Birkenhaus Wellness" width="840"
+          height="420" loading="lazy"></a>
       <nav class="footer-nav" aria-label="Navigace v patičce" data-i18n-label="footerNav">
         <a href="#home" data-i18n="home">Domů</a>
         <a href="#about" data-i18n="about">O chalupě</a>
         <a href="#gallery" data-i18n="gallery">Fotogalerie</a>
+        <a href="#tips" data-i18n="tips">Tipy v okolí</a>
         <a href="#contact" data-i18n="contact">Kontakt</a>
       </nav>
       <div class="credits">
@@ -341,7 +559,7 @@
         </svg></button>
       <div class="reserve-scroll">
         <h2 id="reserve-title" data-i18n="availability" tabindex="-1">Zjistit dostupnost</h2>
-        <div class="smoobu-calendar" id="smoobu-calendar">
+        <div class="availability-calendar">
           <script src="https://rentalbeam.com/v1/embed.js" async></script>
           <div class="rentalbeam-calendar" data-rental-id="0dd4d15d-fa30-4744-a8a4-5fd1cf03319e" data-months-per-row="3"
             data-rows="1" data-month-scale="1" data-theme="auto" data-rb-reserved style="min-height: 386px;"></div>

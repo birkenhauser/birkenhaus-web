@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">Stolní fotbálek</title>
+  <defs>
+    <g id="symbol" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m110 93h116l38 90H72zm-38 90v25h192v-25M91 208l-7 36h12l8-36m128 0 8 36h12l-7-36"/>
+      <path d="M85 153H65m186 0h19m-174-25h20m124 0h17m-164 25h27m29 0h43m28 0h31m-136-25h32m28 0h26m28 0h12"/>
+      <circle cx="161" cy="112" r="5"/>
+      <circle cx="215" cy="112" r="5"/>
+      <circle cx="134" cy="137" r="5"/>
+      <circle cx="206" cy="137" r="5"/>
+      <path d="m161 117-6 7v11h12v-11zm54 0-6 7v11h12v-11zm-81 25-6 7v12h12v-12zm72 0-6 7v12h12v-12z"/>
+      <circle cx="168" cy="166" r="5"/>
+      <path d="M155 194h26"/>
+        </g>
+    <filter id="wide" x="-45%" y="-45%" width="190%" height="190%">
+      <feMorphology operator="dilate" radius="6"/>
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="warm" x="-25%" y="-25%" width="150%" height="150%">
+      <feMorphology operator="dilate" radius="1.5"/>
+      <feGaussianBlur stdDeviation="4.2"/>
+    </filter>
+    <filter id="near" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+  </defs>
+  <use href="#symbol" stroke="#fa950d" filter="url(#wide)" opacity=".8"/>
+  <use href="#symbol" stroke="#ff9900" filter="url(#warm)"/>
+  <use href="#symbol" stroke="#ffc34b" filter="url(#near)"/>
+  <use href="#symbol" stroke="#ffe9a3"/>
+</svg>

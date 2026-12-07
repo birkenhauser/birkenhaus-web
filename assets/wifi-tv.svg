@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">Wi-Fi a TV</title>
+  <defs>
+    <g id="symbol" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="73" y="95" width="190" height="128" rx="12"/>
+      <path d="M74 207h188m-94 16v22m-36 0h72"/>
+      <path d="M128 145a59 59 0 0 1 80 0m-67 13a40 40 0 0 1 54 0m-41 13a21 21 0 0 1 28 0"/>
+      <circle cx="168" cy="185" r="2.4"/>
+        </g>
+    <filter id="wide" x="-45%" y="-45%" width="190%" height="190%">
+      <feMorphology operator="dilate" radius="6"/>
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="warm" x="-25%" y="-25%" width="150%" height="150%">
+      <feMorphology operator="dilate" radius="1.5"/>
+      <feGaussianBlur stdDeviation="4.2"/>
+    </filter>
+    <filter id="near" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+  </defs>
+  <use href="#symbol" stroke="#fa950d" filter="url(#wide)" opacity=".8"/>
+  <use href="#symbol" stroke="#ff9900" filter="url(#warm)"/>
+  <use href="#symbol" stroke="#ffc34b" filter="url(#near)"/>
+  <use href="#symbol" stroke="#ffe9a3"/>
+</svg>
