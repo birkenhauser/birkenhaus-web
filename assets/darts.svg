@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="336" viewBox="0 0 336 336" role="img" aria-labelledby="icon-title">
+  <title id="icon-title">Šipky</title>
+  <defs>
+    <g id="symbol" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M204.174 120.219A76 76 0 1 0 214.781 130.826"/>
+      <path d="M189.938 134.455A56 56 0 1 0 200.545 145.062"/>
+      <path d="M171.966 152.428A31 31 0 1 0 182.572 163.034"/>
+      <path d="M157.321 167.073A12 12 0 1 0 167.927 177.679"/>
+      <path d="m156 179 82-82m-20 1 22-20 3 14 15 4-21 22-21 3zm21 0 12-12"/>
+    </g>
+    <filter id="wide" x="-45%" y="-45%" width="190%" height="190%">
+      <feMorphology operator="dilate" radius="6"/>
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="warm" x="-25%" y="-25%" width="150%" height="150%">
+      <feMorphology operator="dilate" radius="1.5"/>
+      <feGaussianBlur stdDeviation="4.2"/>
+    </filter>
+    <filter id="near" x="-12%" y="-12%" width="124%" height="124%">
+      <feGaussianBlur stdDeviation="1.25"/>
+    </filter>
+  </defs>
+  <use href="#symbol" stroke="#fa950d" filter="url(#wide)" opacity=".8"/>
+  <use href="#symbol" stroke="#ff9900" filter="url(#warm)"/>
+  <use href="#symbol" stroke="#ffc34b" filter="url(#near)"/>
+  <use href="#symbol" stroke="#ffe9a3"/>
+</svg>
